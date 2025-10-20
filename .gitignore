@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+
+# Données/téléchargements
+data/
+models/
+
+# Environnements (si jamais tu en mets un local)
+.venv/
